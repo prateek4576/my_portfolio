@@ -114,44 +114,24 @@
               <a class="nav-link text-sm font-semibold active" href="#home">
                 Home
               </a>
-
               <a class="nav-link text-sm font-semibold" href="#about">
                 About
               </a>
-
               <a class="nav-link text-sm font-semibold" href="#projects">
                 Projects
               </a>
-
               <a class="nav-link text-sm font-semibold" href="#certificates">
                 Certificates
               </a>
-
-              <!-- <a class="nav-link text-sm font-semibold" href="#achievements">
-                Achievements
-              </a> -->
-
               <a class="nav-link text-sm font-semibold" href="#education">
                 Education
               </a>
-
               <a class="nav-link text-sm font-semibold" href="#contact">
                 Contact
               </a>
             </div>
 
             <div class="nav-actions">
-               <!-- Theme Toggle -->
-              <button
-                id="theme-toggle"
-                class="theme-toggle"
-                type="button"
-                aria-label="Switch to light mode"
-                aria-pressed="false"
-              >
-                <i id="theme-icon" class="fa-solid fa-circle-half-stroke"></i>
-              </button>
-
               <!-- Resume -->
               <a
                 href="https://drive.google.com/file/d/1ozC5Z6v5eizatBdTwCMP6JlkjlGhmShD/view?usp=sharing"
@@ -165,17 +145,29 @@
             </div>
           </nav>
 
-          <button
-            id="mobile-menu-btn"
-            
-            aria-label="Open menu"
-            aria-expanded="false"
-            class="md:hidden hamburger w-11 h-11 grid place-items-center"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+          <!-- Shared Right Controls: Theme Toggle (Desktop & Mobile) + Hamburger (Mobile only) -->
+          <div class="nav-right-controls flex items-center gap-2.5">
+            <button
+              id="theme-toggle"
+              class="theme-toggle"
+              type="button"
+              aria-label="Switch to light mode"
+              aria-pressed="false"
+            >
+              <i id="theme-icon" class="fa-solid fa-circle-half-stroke"></i>
+            </button>
+
+            <button
+              id="mobile-menu-btn"
+              aria-label="Open menu"
+              aria-expanded="false"
+              class="md:hidden hamburger w-11 h-11 grid place-items-center"
+            >
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
         </div>
 
         <div id="mobile-menu" class="mobile-menu md:hidden">

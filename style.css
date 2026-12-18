@@ -2880,3 +2880,26 @@ border-radius: 9999px !important;
 margin-top: 8px;
 }
 }
+
+
+
+/* Shared container for Theme Toggle + Hamburger */
+.nav-right-controls {
+  position: relative;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right-controls .theme-toggle {
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+/* On desktop, shift the theme toggle left so it sits right beside the Resume pill */
+@media (min-width: 1101px) {
+  .nav-right-controls {
+    margin-right: 128px;
+  }
+}
