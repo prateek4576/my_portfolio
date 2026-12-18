@@ -1912,13 +1912,13 @@ body.light-mode .hamburger span {
 }
 
 .theme-toggle::after {
-  content: "Press Alt + T to change theme";
+  content: "Toggle Theme ( Alt + T ) ";
 
   position: absolute;
-  bottom: calc(100% + 10px);
+  top: calc(100% + 10px);
   left: 50%;
 
-  transform: translateX(-50%) translateY(4px);
+  transform: translateX(-50%) translateY(-4px);
 
   white-space: nowrap;
 
@@ -1950,6 +1950,58 @@ body.light-mode .hamburger span {
   visibility: visible;
 
   transform: translateX(-50%) translateY(0);
+}
+
+/* LeetCode hover tooltip */
+.leetcode-tooltip {
+position: relative;
+}
+
+.leetcode-tooltip::after {
+content: attr(aria-label);
+
+position: absolute;
+bottom: calc(100% + 10px);
+left: 50%;
+
+transform: translateX(-50%) translateY(4px);
+
+white-space: nowrap;
+
+padding: 7px 10px;
+border-radius: 8px;
+
+background: #111827;
+color: #ffffff;
+
+font-size: 0.72rem;
+font-weight: 600;
+
+border: 1px solid rgba(255, 255, 255, 0.10);
+
+opacity: 0;
+visibility: hidden;
+pointer-events: none;
+
+transition:
+opacity 0.2s ease,
+transform 0.2s ease,
+visibility 0.2s ease;
+
+z-index: 100;
+}
+
+.leetcode-tooltip:hover::after,
+.leetcode-tooltip:focus-visible::after {
+opacity: 1;
+visibility: visible;
+transform: translateX(-50%) translateY(0);
+}
+
+body.light-mode .leetcode-tooltip::after {
+background: #0f172a;
+color: #ffffff;
+border-color: rgba(15, 23, 42, 0.15);
 }
 
 footer .contact-icon,

@@ -141,17 +141,16 @@
             </div>
 
             <div class="nav-actions">
-              <!-- LeetCode -->
-              <a
-                href="https://leetcode.com/u/prateekjangir57/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="nav-leetcode"
-                aria-label="LeetCode"
-                title="LeetCode"
+               <!-- Theme Toggle -->
+              <button
+                id="theme-toggle"
+                class="theme-toggle"
+                type="button"
+                aria-label="Switch to light mode"
+                aria-pressed="false"
               >
-                <span>LC</span>
-              </a>
+                <i id="theme-icon" class="fa-solid fa-circle-half-stroke"></i>
+              </button>
 
               <!-- Resume -->
               <a
@@ -295,10 +294,15 @@
                   <i class="fa-regular fa-paper-plane"></i>
                 </a>
 
-                <!-- <a href="#contact" class="btn-secondary">
-                  Let's Connect
-                  <i class="fa-regular fa-paper-plane"></i>
-                </a> -->
+                <a
+                  href="https://leetcode.com/u/prateekjangir57/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LeetCode"
+                  class="btn-secondary leetcode-tooltip hover:!border-amber-500/40 hover:!text-amber-400"
+                >
+                  <i class="fa-solid fa-code"></i>
+                </a>
               </div>
 
               <div class="mt-9 pt-6 border-t border-white/10 max-w-2xl">
@@ -1451,15 +1455,7 @@
               <i class="fa-regular fa-envelope"></i>
             </a>
 
-            <button
-              id="theme-toggle"
-              class="theme-toggle"
-              type="button"
-              aria-label="Switch to light mode"
-              aria-pressed="false"
-            >
-              <i id="theme-icon" class="fa-solid fa-circle-half-stroke"></i>
-            </button>
+            
           </div>
 
           <div class="text-center">
